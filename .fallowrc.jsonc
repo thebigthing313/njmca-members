@@ -25,6 +25,10 @@
       // Both TanStack spellings count: nested (api/auth/$.ts) and flat
       // (api.hello.ts). Zones match first-listed-wins, so this precedes routes.
       { "name": "api", "patterns": ["src/routes/api/**", "src/routes/api.*"] },
+      // Components render UI and are mounted by route files, so they sit between
+      // routes and lib. They reach route data through getRouteApi, never by
+      // importing a route module.
+      { "name": "components", "patterns": ["src/components/**"] },
       { "name": "routes", "patterns": ["src/routes/**"] }
     ],
     "rules": [
@@ -34,7 +38,7 @@
       { "from": "api", "allow": ["domain", "server", "lib", "api"] },
       {
         "from": "routes",
-        "allow": ["routes", "lib", "domain"],
+        "allow": ["routes", "components", "lib", "domain"],
         // Routes may name a repository's row types without importing its query code.
         "allowTypeOnly": ["server"]
       }
@@ -71,6 +75,12 @@
   "audit": {
     // Only findings this changeset introduces block a commit or a PR; the existing
     // baseline stays visible in full `pnpm fallow` runs without gating day-to-day work.
-    "gate": "new-only"
+    "gate": "new-only",
+    // Complexity and duplication findings that predate #24 moved with their
+    // components into new files, which the path-keyed attribution reads as new
+    // code. These baselines grandfather exactly those findings; anything added
+    // or worsened after them still gates.
+    "healthBaseline": ".fallow-baselines/health.json",
+    "dupesBaseline": ".fallow-baselines/dupes.json"
   }
 }

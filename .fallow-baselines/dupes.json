@@ -1,0 +1,38 @@
+{
+  "clone_groups": [
+    "src/components/AccessBlocked.tsx:14-45|src/components/FirstTimeAccess.tsx:81-111|src/components/Forbidden.tsx:9-39|src/components/ForgotPassword.tsx:55-86",
+    "src/components/AccessBlocked.tsx:12-45|src/components/FirstTimeAccess.tsx:78-111|src/components/ForgotPassword.tsx:52-86",
+    "src/components/FirstTimeAccess.tsx:78-117|src/components/ForgotPassword.tsx:52-92",
+    "src/domain/member-management.ts:214-231|src/domain/member-management.ts:257-273",
+    "src/server/member-import-repository.ts:38-96|src/server/member-management-repository.ts:26-63",
+    "src/domain/member-import-commit.ts:288-305|src/domain/member-management.ts:362-379",
+    "src/server/organization-repository.ts:141-158|src/server/organization-repository.ts:218-232",
+    "src/domain/member-management.ts:142-155|src/domain/member-management.ts:87-100",
+    "src/components/Forbidden.tsx:25-40|src/components/Login.tsx:63-79",
+    "src/lib/member-management.ts:79-93|src/lib/member-management.ts:96-110"
+  ],
+  "clone_fingerprints": [
+    "dup:7bab43eb:4",
+    "dup:3b9f0527:3",
+    "dup:a2228c0f:2",
+    "dup:b79fd712:2",
+    "dup:1b9a8d44:2",
+    "dup:fcdfccfc:2",
+    "dup:38f545b5:2",
+    "dup:b0e341e0:2",
+    "dup:537f7468:2",
+    "dup:6cda306a:2"
+  ],
+  "normalized_clone_fingerprints": [
+    "dup:c77b3abb6f87acd9-7:4",
+    "dup:c77b3abb6f87acd9-8:3",
+    "dup:c77b3abb6f87acd9-1:2",
+    "dup:c77b3abb6f87acd9-6:2",
+    "dup:c77b3abb6f87acd9-2:2",
+    "dup:c77b3abb6f87acd9-9:2",
+    "dup:c77b3abb6f87acd9-10:2",
+    "dup:c77b3abb6f87acd9-3:2",
+    "dup:c77b3abb6f87acd9-4:2",
+    "dup:c77b3abb6f87acd9-5:2"
+  ]
+}
