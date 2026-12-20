@@ -1,0 +1,123 @@
+{
+  "finding_counts": {
+    "scripts/db/env.mjs": {
+      "crap_high": {
+        "count": 1
+      },
+      "crap_moderate": {
+        "count": 1
+      }
+    },
+    "src/components/FirstTimeAccess.tsx": {
+      "crap_critical": {
+        "count": 1
+      },
+      "crap_moderate": {
+        "count": 1
+      }
+    },
+    "src/components/ForgotPassword.tsx": {
+      "crap_moderate": {
+        "count": 1
+      }
+    },
+    "src/components/Login.tsx": {
+      "crap_moderate": {
+        "count": 1
+      }
+    },
+    "src/components/admin/members/CsvImportPreviewPanel.tsx": {
+      "complexity_moderate": {
+        "count": 1
+      },
+      "crap_moderate": {
+        "count": 5
+      }
+    },
+    "src/components/admin/members/MemberDialog.tsx": {
+      "crap_critical": {
+        "count": 1
+      }
+    },
+    "src/components/admin/members/MembersAdmin.tsx": {
+      "crap_high": {
+        "count": 2
+      }
+    },
+    "src/components/admin/members/RoleAssignmentManager.tsx": {
+      "crap_critical": {
+        "count": 1
+      },
+      "crap_moderate": {
+        "count": 1
+      }
+    },
+    "src/components/admin/organizations/OrganizationsAdmin.tsx": {
+      "crap_high": {
+        "count": 1
+      }
+    },
+    "src/domain/member-import-commit.ts": {
+      "complexity_high": {
+        "count": 1
+      },
+      "crap_high": {
+        "count": 1
+      }
+    },
+    "src/domain/member-import-preview.ts": {
+      "complexity_critical": {
+        "count": 1
+      },
+      "complexity_moderate": {
+        "count": 1
+      },
+      "crap_critical": {
+        "count": 1
+      },
+      "crap_moderate": {
+        "count": 1
+      }
+    },
+    "src/server/current-member-access.ts": {
+      "crap_moderate": {
+        "count": 1
+      }
+    },
+    "src/server/current-member-actor.ts": {
+      "crap_high": {
+        "count": 1
+      }
+    },
+    "src/server/member-otp.ts": {
+      "crap_high": {
+        "count": 1
+      },
+      "crap_moderate": {
+        "count": 1
+      }
+    },
+    "src/server/member-repository.ts": {
+      "crap_moderate": {
+        "count": 1
+      }
+    },
+    "src/server/organization-repository.ts": {
+      "crap_moderate": {
+        "count": 4
+      }
+    },
+    "src/server/role-assignment-repository.ts": {
+      "crap_high": {
+        "count": 1
+      },
+      "crap_moderate": {
+        "count": 2
+      }
+    }
+  },
+  "runtime_coverage_findings": [],
+  "target_keys": [
+    "scripts/db/env.mjs:untested risk"
+  ]
+}

@@ -31,22 +31,6 @@ export default tseslint.config(
     },
   },
   {
-    // A file route exports `Route` and keeps its component local, because
-    // createFileRoute references the component rather than importing it. The
-    // rule wants the component exported instead, and exporting it produces an
-    // unused export that fallow's dead-code gate rejects — the two gates
-    // contradict each other here, and the export exists only to satisfy the
-    // linter. The cost is that editing a route triggers a full reload instead of
-    // a state-preserving refresh.
-    //
-    // The rule stays on everywhere else, so it applies to the component modules
-    // the split in #24 will create.
-    files: ['src/routes/**'],
-    rules: {
-      'react-refresh/only-export-components': 'off',
-    },
-  },
-  {
     // Node scripts and this config file. Not linted before the flat-config
     // migration; the eslintrc setup only reached .ts and .tsx.
     files: ['**/*.{js,mjs,cjs}'],
